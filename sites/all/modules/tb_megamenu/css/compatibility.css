@@ -1,0 +1,51 @@
+/* Core */
+
+.tb-megamenu{
+  position: relative;
+}
+.tb-megamenu .nav,
+.tb-megamenu .tb-block ul, .tb-megamenu .tb-block .nav {
+  padding: 0;
+}
+.tb-megamenu .tb-block ul li, .tb-megamenu .tb-block .nav li {
+  list-style: none;
+}
+.tb-megamenu .block-view-demo .item-list ul li{
+  border-bottom:1px solid #444;
+}
+.tb-megamenu .dropdown-submenu:hover .dropdown-menu{
+  display:none;
+}
+@media (max-width: 979px) {
+  .tb-megamenu .nav-collapse .dropdown-menu .views-field-field-image a{
+    border-top:0 none;
+  }
+  #user-login-form .item-list li a{
+    border:0 none;
+  }
+  .tb-megamenu .nav-collapse, .tb-megamenu .nav-collapse.collapse{
+    z-index: 999;
+  }
+}
+/* End Core */
+/*
+     FILE ARCHIVED ON 23:44:51 Jan 14, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 21:50:48 Mar 07, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.676
+  exclusion.robots: 0.08
+  exclusion.robots.policy: 0.058
+  esindex: 0.008
+  cdx.remote: 38.871
+  LoadShardBlock: 342.963 (3)
+  PetaboxLoader3.datanode: 184.296 (5)
+  PetaboxLoader3.resolve: 357.326 (3)
+  load_resource: 233.352
+  loaddict: 28.94
+*/

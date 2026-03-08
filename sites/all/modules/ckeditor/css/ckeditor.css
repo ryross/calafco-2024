@@ -1,0 +1,54 @@
+/* General indentation & positioning classes */
+
+.rteindent1 {
+    margin-left: 40px;
+}
+.rteindent2 {
+    margin-left: 80px;
+}
+.rteindent3 {
+    margin-left: 120px;
+}
+.rteindent4 {
+    margin-left: 160px;
+}
+.rteleft {
+    text-align: left;
+}
+.rteright {
+    text-align: right;
+}
+.rtecenter {
+    text-align: center;
+}
+.rtejustify {
+    text-align: justify;
+}
+.ibimage_left {
+    float: left;
+}
+.ibimage_right {
+    float: right;
+}
+
+/*
+     FILE ARCHIVED ON 23:45:19 Jan 14, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 21:51:03 Mar 07, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.867
+  exclusion.robots: 0.066
+  exclusion.robots.policy: 0.054
+  esindex: 0.009
+  cdx.remote: 8.43
+  LoadShardBlock: 126.805 (3)
+  PetaboxLoader3.datanode: 1184.358 (5)
+  PetaboxLoader3.resolve: 167.603 (3)
+  load_resource: 1237.911
+  loaddict: 1030.873
+*/

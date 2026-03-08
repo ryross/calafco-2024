@@ -1,0 +1,47 @@
+.ctools-locked {
+  color: red;
+  border: 1px solid red;
+  padding: 1em;
+}
+
+.ctools-owns-lock {
+  background: #ffffdd none repeat scroll 0 0;
+  border: 1px solid #f0c020;
+  padding: 1em;
+}
+
+a.ctools-ajaxing,
+input.ctools-ajaxing,
+button.ctools-ajaxing,
+select.ctools-ajaxing {
+  padding-right: 18px !important;
+  background: url(/web/20240114234449im_/https://calafco.org/sites/all/modules/ctools/images/status-active.gif) right center no-repeat;
+}
+
+div.ctools-ajaxing {
+  float: left;
+  width: 18px;
+  background: url(/web/20240114234449im_/https://calafco.org/sites/all/modules/ctools/images/status-active.gif) center center no-repeat;
+}
+
+/*
+     FILE ARCHIVED ON 23:44:49 Jan 14, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 21:50:35 Mar 07, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.573
+  exclusion.robots: 0.042
+  exclusion.robots.policy: 0.032
+  esindex: 0.01
+  cdx.remote: 14.568
+  LoadShardBlock: 149.898 (3)
+  PetaboxLoader3.datanode: 121.479 (5)
+  PetaboxLoader3.resolve: 67.74 (2)
+  load_resource: 62.309
+  loaddict: 16.027
+*/

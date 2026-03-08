@@ -1,0 +1,30 @@
+/* Avoid scroll bar issues when the slider is next to the edge of the page */
+.flexslider .flex-direction-nav a,
+.flexslider .flex-direction-nav a {
+  display: none;
+}
+.flexslider:hover .flex-direction-nav a,
+.flexslider:hover .flex-direction-nav a {
+  display: block;
+}
+/*
+     FILE ARCHIVED ON 23:45:43 Jan 14, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 21:50:49 Mar 07, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.609
+  exclusion.robots: 0.045
+  exclusion.robots.policy: 0.036
+  esindex: 0.01
+  cdx.remote: 34.047
+  LoadShardBlock: 516.112 (3)
+  PetaboxLoader3.datanode: 389.897 (5)
+  PetaboxLoader3.resolve: 211.309 (3)
+  load_resource: 128.28
+  loaddict: 45.048
+*/
